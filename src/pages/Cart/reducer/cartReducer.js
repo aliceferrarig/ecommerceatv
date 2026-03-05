@@ -1,7 +1,7 @@
 import { ActionTypes } from "../../../redux/constants/action-type";
 
 const initialState = {
-  cart: [], // each item: { id, name, price, quantity }
+  cart: [], // cada item: { id, name, price, quantity }
   totalPrice: 0,
 };
 

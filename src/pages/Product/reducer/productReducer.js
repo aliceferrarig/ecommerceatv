@@ -2,8 +2,8 @@ import { ActionTypes } from "../../../redux/constants/action-type";
 
 const initialState = {
   products: [],
-  status: "idle", // Added an initial status of "idle" for clarity
-  loading: false, // Added a loading flag
+  status: "idle", // status inicial
+  loading: false, // flag de carregamento
 };
 
 export const productReducer = (state = initialState, { type, payload }) => {
@@ -16,7 +16,7 @@ export const productReducer = (state = initialState, { type, payload }) => {
       return { ...state, status: "rejected", loading: false };
     // case ActionTypes.SELECTED_PRODUCT:
     //   return state;
-    // You can add more cases for other action types as needed
+    // Você pode adicionar mais casos para outros tipos de ação conforme necessário
     default:
       return state;
   }

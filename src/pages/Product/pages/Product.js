@@ -55,7 +55,7 @@ class Product extends React.Component {
           <div>
             {showAlert && (
               <div className="alert alert-success alert-dismissible fade show" role="alert">
-                Product added to cart
+                Produto adicionado ao carrinho
                 <button
                   type="button"
                   onClick={() => this.setState({ showAlert: false })}
@@ -72,12 +72,12 @@ class Product extends React.Component {
                   <h5 className="product-title mt-3">
                     {product.title.slice(0, 20)}
                   </h5>
-                  <h6>{product.price} Rs</h6>
+                  <h6>R$ {product.price}</h6>
                   <button
                     className="btn"
                     onClick={() => this.handleAddToCart(product)}
                   >
-                    Add To Cart
+                    Adicionar ao Carrinho
                   </button>
                 </div>
               ))}
@@ -86,7 +86,7 @@ class Product extends React.Component {
         ) : (
           <div className="d-flex justify-content-center">
             <div className="spinner-border" role="status">
-              <span className="sr-only">Loading...</span>
+              <span className="sr-only">Carregando...</span>
             </div>
           </div>
         )}

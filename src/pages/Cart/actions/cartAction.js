@@ -23,6 +23,3 @@ export const decreaseQuantityAction = (id) => ({
   type: ActionTypes.DECREASE_QUANTITY,
   payload: { id },
 });
-
-
-
